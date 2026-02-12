@@ -1,0 +1,74 @@
+<!DOCTYPE html>  
+<html lang="id">  
+<head>  
+    <meta charset="UTF-8">  
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">  
+    <title>Login</title>  
+    <link rel="stylesheet" href="login.css">  
+</head>
+<body>  
+    <header>  
+        <h1>Join Member Itera</h1>  
+    </header>  
+    <main>  
+        <section>  
+            <form id="loginForm">  
+                <label for="username">Nama Lengkap:</label><br>  
+                <input type="text" id="username" required><br><br>  
+                <label for="password">Passport:</label><br>  
+                <input type="password" id="password" required><br><br>  
+                <p>Hubungi 087784204376 untuk masuk</p>
+                <button type="submit" value="Login">Masuk</button>
+            </form>  
+            <p id="loginResult"></p>  
+        </section>  
+    </main>  
+    <script src="loginscript.js"></script>  
+</body>
+<style>
+h1 {
+    text-align: center;
+}
+body {
+    background-color: gray ;
+    background-repeat: no-repeat;
+    color: #fff;
+}
+form {
+    display: block;
+    box-sizing: border-box;
+    padding: 40px;
+    width: 100%;
+    height: 100%;
+    backdrop-filter: brightness(40%);
+    flex-direction: column;
+    display: flex;
+    gap: 5px;
+}
+    label {
+    color: #fff;
+    text-transform: uppercase;
+    font-size: 10px;
+    letter-spacing: 2px;
+    padding-left: 10px;
+}
+input {
+    background: rgba(255, 255, 255, 0.3);
+    height: 40px;
+    line-height: 40px;
+    border-radius: 20px;
+    padding: 0px 20px;
+    color: #fff;
+}
+button {
+    background: rgba(45, 126, 231);
+    height: 40px;
+    line-height: 40px;
+    border-radius: 40px;
+    border: none;
+    margin: 10px 0px;
+    box-shadow: 0px 0px 5px rgba(0,0,0,0.3);
+    color: #fff;
+}
+</style>
+</html>

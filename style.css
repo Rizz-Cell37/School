@@ -1,0 +1,64 @@
+body {  
+    font-family: Arial, sans-serif;  
+    margin: 0;  
+    padding: 0;  
+    background-color: #f4f4f4;  
+    text-align: center;
+}  
+
+header {  
+    background: #333;  
+    color: #fff;  
+    padding: 10px 0;  
+    text-align: center;  
+}  
+
+nav ul {  
+    list-style: none;  
+    padding: 0;  
+}  
+
+nav ul li {  
+    display: inline;  
+    margin: 0 15px;  
+}  
+
+nav ul li a {  
+    color: white;  
+    text-decoration: none;  
+}  
+
+main {  
+    padding: 20px;  
+}  
+
+.hidden {  
+    display: none;  
+}
+
+.mapel-container {  
+    display: flex;  
+    flex-wrap: wrap; /* Membuat elemen bisa membungkus jika ruang terbatas */  
+    justify-content: space-between; /* Mengatur jarak antar item */  
+    align-items: center; /* Mengatur elemen agar rata tengah secara vertikal */  
+    margin-top: 20px; /* Menambahkan jarak atas */  
+}  
+
+.mapel-item {  
+    text-align: center; /* Mengatur teks berada di tengah */  
+    margin: 10px; /* Menambahkan jarak antar mata pelajaran */  
+    flex: 0 1 calc(20% - 20px); /* Menentukan proporsi lebar untuk 5 item dalam 1 baris */  
+    box-sizing: border-box; /* Memastikan padding dan margin dihitung di dalam lebar */  
+}  
+
+.mapel-item img {  
+    width: 100px; /* Atur lebar gambar */  
+    height: auto; /* Tinggi otomatis sesuai proporsi gambar */  
+    border-radius: 10px; /* Membuat sudut gambar melengkung */  
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Menambahkan bayangan pada gambar */  
+    transition: transform 0.2s; /* Menambahkan efek transisi */  
+}  
+
+.mapel-item:hover img {  
+    transform: scale(1.05); /* Memberikan efek perbesaran saat hover */  
+}

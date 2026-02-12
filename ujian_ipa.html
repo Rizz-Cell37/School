@@ -1,0 +1,52 @@
+<!DOCTYPE html>  
+<html lang="id">  
+<head>  
+    <meta charset="UTF-8">  
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">  
+    <title>Ujian IPA - Sekolah XYZ</title>  
+    <link rel="stylesheet" href="styles.css">  
+</head>  
+<body>  
+    <header>  
+        <h1>Ujian IPA</h1>  
+        <nav>  
+            <ul>  
+                <li><a href="homepage.html">Beranda</a></li>  
+            </ul>  
+        </nav>  
+    </header>  
+
+    <main>  
+        <section>  
+            <h2>Soal Ujian IPA</h2>  
+            <form id="ujianIPAForm">
+                <fieldset>
+                <legend>Apa zat yang tidak dapat dimanfaatkan oleh tubuh?</legend>
+                <input type="radio" id="A.hhh" name="fill" value="h"/>
+                <label for="hhh">A.hhh</label><br>
+                <input type="radio" id="B.hhh" name="fill" value="h"/>
+                <label for="hhh">B.hhh</label><br>
+                <input type="radio" id="C.hhh" name="fill" value="h"/>
+                <label for="hhh">C.hhh</label><br>
+                <input type="radio" id="D.hhh" name="fill" value="h"/>
+                <label for="hhh">D.hhh</label><br>
+                </fieldset>
+            </form>
+                
+                <label for="soal2">2. Apa yang dimaksud dengan fotosintesis?</label><br>  
+                <input type="text" id="soal2" required><br><br>  
+                
+                <input type="submit" value="Kirim">  
+            </form>  
+            <p id="ujianIPAResult"></p>  
+        </section>  
+    </main>  
+
+    <script>  
+        document.getElementById('ujianIPAForm').addEventListener('submit', function(event) {  
+            event.preventDefault();  
+            document.getElementById('ujianIPAResult').innerText = "Terima kasih telah mengerjakan ujian IPA!";  
+        });  
+    </script>  
+</body>  
+</html>

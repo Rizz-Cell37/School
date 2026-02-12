@@ -1,0 +1,115 @@
+<!DOCTYPE html>  
+<html lang="id">  
+<head>  
+    <meta charset="UTF-8">  
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">  
+    <title>ITERA</title>  
+    <link rel="stylesheet" href="style.css">  
+</head>  
+<body>  
+    <header>  
+        <h1>Selamat Datang di SMK Islam Tenjonagara</h1>  
+        <nav>  
+            <ul>
+                <li><a href="#beranda" onclick="showSection('beranda')">Beranda</a></li>  
+                <li><a href="#guru" onclick="showSection('guru')">Staf Guru</a></li>  
+                <li><a href="#osis" onclick="showSection('osis')">OSIS</a></li>  
+                <li><a href="#ujian" onclick="showSection('ujian')">Ujian</a></li>    
+                <li><a href="log out.html">Logout</a></li> <!-- Menambahkan tautan Logout -->  
+            </ul>  
+        </nav>
+    </header>  
+
+    <main>
+        <section id="beranda">  
+            <img src="sekola.png" width="370" height="200">
+            <p>Project Ini Masih Dalam Pengembangan</p>
+            
+            <img src="iky.png" width="370" height="200">
+            <p>Beliau lah yang membuat situs ini</p>
+            <p>enya abi :v</p>
+            <p>bantuan atuhh eungg mehh tereh</p>
+            <p>tadi na mh hayang angeus sa acan kelas 11, ehh ayeuna geus ek kaluar sakola masih can anggeus</p>
+            <p>very very "TOLOL" for me</p>
+            <p>aya nu minat mantuan proyek ieu atau cuma ek bobacot doank gass chat wa urang nu tadi, ku urang asup keun kana grup proyek urang</p>
+            <p>AYO KITA TUNJUKAN PADA DUNYA, BAHWA MESKI KITA BUKAN JURUSAN RPL, TAPI KITA JAGO DALAM DUNYA PERCODEAN</p>
+            <p>:v</p>
+            <p>enya sok chat bisi ek join grup urang atau bisi ek ngobrol gaje ge lahh, nu penting te mudeng otak urang ngome nu kieu patut bari teu angeus wae</p>
+ 
+        </section>  
+
+        <section id="guru" class="hidden">  
+            <h2>Staf Guru</h2>  
+            <ul>  
+                <li>Guru A</li>  
+                <li>Guru B</li>  
+                <li>Guru C</li>  
+            </ul>  
+        </section>  
+
+        <section id="osis" class="hidden">  
+            <h2>OSIS</h2>  
+            <p>Organisasi Siswa Intra Sekolah (OSIS) merupakan wadah untuk menampung aspirasi dan kreativitas siswa.</p>  
+            <ul>  
+                <li>Osis A</li>  
+                <li>Osis B</li>  
+                <li>Osis C</li>  
+            </ul>  
+        </section>  
+
+        <section id="ujian" class="hidden">  
+            <div id="ujian" class="section">  
+                <h2>Ujian</h2>  
+                <p>Pilih mata pelajaran yang ingin kamu ujikan:</p>  
+                <div class="mapel-container">  
+                    <div class="mapel-item">  
+                        <a href="ujian_ipa.html">  
+                            <img src="https://via.placeholder.com/100" alt="Ujian IPA">  
+                            <p>Ujian IPA</p>  
+                        </a>  
+                    </div>  
+                    <div class="mapel-item">  
+                        <a href="ujian_ips.html">  
+                            <img src="https://via.placeholder.com/100" alt="Ujian IPS">  
+                            <p>Ujian IPS</p>  
+                        </a>  
+                    </div>  
+                    <div class="mapel-item">  
+                        <a href="ujian_matematika.html">  
+                            <img src="https://via.placeholder.com/100" alt="Ujian Matematika">  
+                            <p>Ujian Matematika</p>  
+                        </a>  
+                    </div>  
+                    <div class="mapel-item">  
+                        <a href="ujian_bahasa.html">  
+                            <img src="https://via.placeholder.com/100" alt="Ujian Bahasa">  
+                            <p>Ujian Bahasa</p>  
+                        </a>  
+                    </div>  
+                    <div class="mapel-item">  
+                        <a href="ujian_seni.html">  
+                            <img src="https://via.placeholder.com/100" alt="Ujian Seni">  
+                            <p>Ujian Seni</p>  
+                        </a>  
+                    </div>  
+                </div>  
+            </div> 
+        </section>  
+    </main>  
+
+    <script src="script.js">
+    // Cek status login  
+    window.onload = function() {  
+        const loggedIn = localStorage.getItem('loggedIn');  
+        const logoutLink = document.querySelector('nav ul li a[href="logout.html"]');  
+        
+        if (loggedIn) {  
+            logoutLink.style.display = 'block';  
+        } else {  
+            logoutLink.style.display = 'none';  
+        }  
+    }
+    </script>
+
+</body>  
+</html>
